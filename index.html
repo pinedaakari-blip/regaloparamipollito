@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi pollito 🐥</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="petals"></div>
+
+<audio id="bgMusic" loop>
+  <source src="audio/prettiest-to-me.mp3" type="audio/mpeg">
+</audio>
+<button id="musicToggle" class="music-btn">🔇</button>
+
+<section id="screen1" class="screen active">
+  <div class="paper-card">
+    <div class="mini-heart"></div>
+
+    <div class="cat-wrap">
+      
+      <img src="img/gatito.jfif" alt="Gatito feliz saludando" class="cat">
+    </div>
+
+    <h1>Hola mi pollito</h1>
+    <p class="subtitle">Tengo un regalo para ti.<br>¿Quieres verlo?</p>
+
+    <div class="btn-row">
+      <button class="pill-btn primary" onclick="showScreen('screen3')">Sí, mi niña</button>
+      <button class="pill-btn" onclick="showScreen('screen2')">No, tonta</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PANTALLA 2: RECHAZO ===================== -->
+<section id="screen2" class="screen">
+  <div class="paper-card">
+    <div class="cat-wrap-sad">
+      <!-- ✏️ Reemplaza el src por la ruta real de tu imagen -->
+      <img src="img/gatitotriste.jfif" alt="Gatito triste llorando" class="cat">
+    </div>
+
+    <h1>Pero cielo...</h1>
+    <p class="subtitle">Lo hice con el corazón, tienes que verlo.</p>
+
+    <div class="btn-row">
+      <button class="pill-btn primary" onclick="showScreen('screen1')">Volvamos atrás</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PANTALLA 3: REGALO INICIAL ===================== -->
+<section id="screen3" class="screen">
+  <div class="sub-wrap" style="max-width:980px;">
+    <div class="gift-layout">
+
+      <div class="letter-card">
+        <h2>De mi, para tu</h2>
+        <p>
+          ¿Como pudo un corazón como el tuyo 
+                amar a un corazón como el mio?
+                <br><br>
+                Si puediera elegir estar en algun lugar, 
+                definitivamente eligiria estar a tu lado,
+                no solo hoy, no solo un día, si no estar 
+                ahi, contigo, siempre.
+                365 días han pasado y cuanto mas tiempo
+                paso y hablo contigo, más siento que te amo
+                las palabras no alcanzan para describir por
+                completo cuanto es mi amor hacia a ti, 
+                mi Chilv.
+            </p>
+        <!-- ✏️ Personaliza este texto con tus propias palabras -->
+        <p class="signature">— Tu piojito empalagoso</p>
+      </div>
+
+      <div class="tree-card">
+        <div class="tree-stage" id="treeStage">
+          <div class="branch b1"></div>
+          <div class="branch b2"></div>
+          <div class="branch b3"></div>
+          <div class="tree-trunk"></div>
+          <!-- las hojas-corazón se generan con JavaScript -->
+        </div>
+        <p class="tree-caption">Florece con cada razon para amarte</p>
+      </div>
+
+    </div>
+
+    <div class="continue-wrap">
+      <button class="pill-btn primary" onclick="showScreen('screen4')">Continuemos, cielo</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PANTALLA 4: MENÚ DE SORPRESAS ===================== -->
+<section id="screen4" class="screen">
+  <div class="sub-wrap" style="max-width:760px;">
+    <h1 class="menu-title"> Dale clicl a lo que desees ver primero:3</h1>
+    <p class="menu-sub">Uno por uno, cielo</p>
+
+    <div class="menu-grid">
+      <button class="menu-card" onclick="showScreen('sub-carta')">
+        <span class="menu-icon">｡˃ ᵕ ˂ ♡</span>
+        
+      </button>
+      <button class="menu-card" onclick="showScreen('sub-fotos')">
+        <span class="menu-icon">˖°📷 ༘ </span>
+       
+      </button>
+      <button class="menu-card" onclick="showScreen('sub-razones')">
+        <span class="menu-icon">♡ྀི ₊</span>
+    
+      </button>
+      <button class="menu-card" onclick="showScreen('sub-poema')">
+        <span class="menu-icon">𓇢𓆸</span>
+        
+      </button>
+      <button class="menu-card" onclick="showScreen('sub-musica')">
+        <span class="menu-icon">🎧ྀི♪</span>
+        
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SUB-PANTALLA: CARTA ===================== -->
+<section id="sub-carta" class="screen">
+  <div class="sub-wrap">
+    <div class="sub-card">
+      <h2>Solo escribirte</h2>
+      <div class="letter-full">
+        <!-- ✏️ Escribe aquí tu carta completa -->
+        <p>Hola mi cielo c:</p>
+        <p>
+          Mi yo de hace 365 probablemente nunca esperaria escribir algo asi por ti
+          y no lo digo de mala forma, porque tu eres mi amor más lindo de la forma
+          menos esperada.
+        </p>
+        <p>
+          Nunca fui demasiado cursi, ademas de mis lagrimas nunca supe expresarme 
+          correctamente cuando sentia algo, tampoco quise hacerlo completamente 
+          y sinceramente, cuando comence a amarte tampoco sabia como expresarlo, 
+          pense en ocultarlo, pero como un tarro completamente lleno y desvordandose
+          tenia que buscar una forma de expresarlo. Muchas cosas cambian cuando amas
+          a alguien de la forma en la que te amo a ti. Mi amor por ti no fue algo
+          instantaneo como una pelicula tonta de romance, fue creciendo mientras 
+          más te conocia y mas pasaba tiempo contigo, te convertiste en ese chico
+          con el que simplemente senti un "click" especial, lo cual es gracioso de 
+          decir, por que de alguna manera somos similares tanto como diferentes en
+          distintos aspectos y por ello nos convertimos en polos opuestos atrayendose.
+          Hoy sin miedo y con certeza puedo decir que eres el hombre que amo con cada
+          cachito de mi que no sabia era capaz de amar. Agradezco a lo que sea que te
+          haya puesto en mi vida, Silvercito, puesto que te convertiste en mi persona
+          incluso con la distancia, sin poder besarte o abrazarte como deseara hacerlo,
+          te amo, aunque no te tenga fisicamente a mi lado te siento mas cerca que 
+          a cualquier otra persona, me haces feliz con solo llamarme por alguno de los
+          apodos cariñosos que me pusiste y por la forma en la que haces que la 
+          distancia no pese tanto al hablar de nuestro futuro juntos.
+          </p>
+        <p>
+          No se si lo he dicho antes, pero estoy orgullosa de tenerte a ti como la
+          persona a la que amo, por ser el increible hombre que eres. Muchas cosas 
+          de ti me fascinan completamente, desde tu esfuerzo por las cosas que haces,
+          tu firmeza con decisiones, el como me aguantas y muchas cosas más. 
+          Soy afortunada de que me ames y agradezco de todo corazon que sea mutuo.
+          Gracias por ser tu mismo y por estar para mi cuando nunca espere tener 
+          a alguien como te tengo a ti.
+           </p>
+        <p>
+          Mi corazon te pertenece por completo y mientras sea asi, mis ojos nunca 
+          miraran a nadie que no seas tu, mi amor. Eres mi gran regalo y lo mas 
+          lindo que pude haber pedido. Te amo sin siquiera haberte tocado antes,
+          aunque las cosas aveces sean dificiles, te amo y seguire haciendolo
+          siempre que me lo permitas. Para mi eres y siempre seras tú.
+      </div>
+      <div class="continue-wrap">
+        <button class="pill-btn primary" onclick="showScreen('screen4')">Otro, otro</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SUB-PANTALLA: FOTOS ===================== -->
+<section id="sub-fotos" class="screen">
+  <div class="sub-wrap">
+    <div class="sub-card">
+      <h2>Yo y tu, tu y yo</h2>
+      <p class="small-text">Pequeño muro de recuerdos ♡</p>
+      <div class="polaroid-grid">
+        <!-- ✏️ Cada polaroid usa una foto (img/FotoN.png, 2000x2000) y un texto editable debajo -->
+        <div class="polaroid" style="--rot:-4deg;"><img src="img/Foto1.png" alt="Foto 1"><span>07/12/25</span></div>
+        <div class="polaroid" style="--rot:3deg;"><img src="img/Foto2.png" alt="Foto 2"><span>02/01/26</span></div>
+        <div class="polaroid" style="--rot:-2deg;"><img src="img/Foto3.png" alt="Foto 3"><span>07/01/26</span></div>
+        <div class="polaroid" style="--rot:5deg;"><img src="img/Foto4.png" alt="Foto 4"><span>08/01/26</span></div>
+        <div class="polaroid" style="--rot:-3deg;"><img src="img/Foto5.png" alt="Foto 5"><span>12/01/26</span></div>
+        <div class="polaroid" style="--rot:4deg;"><img src="img/Foto6.png" alt="Foto 6"><span>15/01/26</span></div>
+        <div class="polaroid" style="--rot:-5deg;"><img src="img/Foto7.png" alt="Foto 7"><span>16/01/26</span></div>
+        <div class="polaroid" style="--rot:2deg;"><img src="img/Foto8.png" alt="Foto 8"><span>18/01/26</span></div>
+        <div class="polaroid" style="--rot:-6deg;"><img src="img/Foto9.png" alt="Foto 9"><span>06/02/26</span></div>
+        <div class="polaroid" style="--rot:3deg;"><img src="img/Foto10.png" alt="Foto 10"><span>07/02/26</span></div>
+        <div class="polaroid" style="--rot:-3deg;"><img src="img/Foto11.png" alt="Foto 11"><span>11/02/26</span></div>
+        <div class="polaroid" style="--rot:6deg;"><img src="img/Foto12.png" alt="Foto 12"><span>13/02/26</span></div>
+        <div class="polaroid" style="--rot:-4deg;"><img src="img/Foto13.png" alt="Foto 13"><span>21/02/26</span></div>
+        <div class="polaroid" style="--rot:2deg;"><img src="img/Foto14.png" alt="Foto 14"><span>06/03/26</span></div>
+        <div class="polaroid" style="--rot:-2deg;"><img src="img/Foto15.png" alt="Foto 15"><span>24/06/26</span></div>
+        <div class="polaroid" style="--rot:5deg;"><img src="img/Foto16.png" alt="Foto 16"><span>26/03/26</span></div>
+        <div class="polaroid" style="--rot:-3deg;"><img src="img/Foto17.png" alt="Foto 17"><span>29/05/26</span></div>
+      </div>
+      <div class="continue-wrap">
+        <button class="pill-btn primary" onclick="showScreen('screen4')">Nexttt</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SUB-PANTALLA: RAZONES ===================== -->
+<section id="sub-razones" class="screen">
+  <div class="sub-wrap">
+    <div class="sub-card">
+      <h2>Solo unas de las razones por las que te amo</h2>
+      <!-- ✏️ Edita, agrega o quita las razones que quieras -->
+      <div class="notes-grid">
+        <div class="note" style="background:#f6c9d3; --rot:-3deg;">Te amo por tu fuerza</div>
+        <div class="note" style="background:#f4d58d; --rot:2deg;">Te amo por tu tranquilidad al hablar</div>
+        <div class="note" style="background:#eab8c5; --rot:4deg;">Te amo por tu risa</div>
+        <div class="note" style="background:#cfe8d6; --rot:-2deg;">Te amo por tus ojos</div>
+        <div class="note" style="background:#f6c9d3; --rot:3deg;">Te amo por la increíble persona que eres</div>
+        <div class="note" style="background:#f4d58d; --rot:-4deg;">Te amo por como te esfuerzas</div>
+        <div class="note" style="background:#eab8c5; --rot:5deg;">Te amo por trabajador (y admiro eso)</div>
+        <div class="note" style="background:#cfe8d6; --rot:-3deg;">Te amo por tu cabello desordenado</div>
+        <div class="note" style="background:#f6c9d3; --rot:2deg;">Te amo por tu voz</div>
+        <div class="note" style="background:#f4d58d; --rot:-5deg;">Te amo por el tiempo que me das</div>
+        <div class="note" style="background:#eab8c5; --rot:4deg;">Te amo por tus mensajes</div>
+        <div class="note" style="background:#cfe8d6; --rot:-2deg;">Te amo por como amas</div>
+        <div class="note" style="background:#f6c9d3; --rot:3deg;">Te amo por tu cariño y respeto a los mayores</div>
+        <div class="note" style="background:#f4d58d; --rot:-3deg;">Te amo porque sabes cocinar jej</div>
+        <div class="note" style="background:#eab8c5; --rot:2deg;">Te amo por el futuro que tenemos</div>
+        <div class="note" style="background:#cfe8d6; --rot:-4deg;">Te amo porque me escuchas</div>
+        <div class="note" style="background:#f6c9d3; --rot:5deg;">Te amo por tu lado amable</div>
+        <div class="note" style="background:#f4d58d; --rot:-2deg;">Te amo por alegrar mis días</div>
+        <div class="note" style="background:#eab8c5; --rot:3deg;">Te amo por la dedicación que tienes a lo que te gusta</div>
+        <div class="note" style="background:#cfe8d6; --rot:-3deg;">Te amo por como me haces reír</div>
+        <div class="note" style="background:#f6c9d3; --rot:4deg;">Te amo por estar para mí</div>
+        <div class="note" style="background:#f4d58d; --rot:-2deg;">Te amo por la motivación que me das</div>
+        <div class="note" style="background:#eab8c5; --rot:2deg;">Te amo por tu creatividad</div>
+        <div class="note" style="background:#cfe8d6; --rot:-5deg;">Te amo por especial</div>
+        <div class="note" style="background:#f6c9d3; --rot:3deg;">Te amo por rarito</div>
+        <div class="note" style="background:#f4d58d; --rot:-3deg;">Te amo y nunca me cansaré de decirlo</div>
+      </div>
+      <div class="continue-wrap">
+        <button class="pill-btn primary" onclick="showScreen('screen4')">Lo que sigue aaa</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SUB-PANTALLA: POEMA ===================== -->
+<section id="sub-poema" class="screen">
+  <div class="sub-wrap">
+    <div class="sub-card">
+      <h2>Como bien romantico y asi</h2>
+      <!-- ✏️ Reemplaza por tu propio poema -->
+      <p class="poem">
+        Sin saberlo, sin esperarlo,<br>
+        te convertiste en lo que siempre busqué<br>
+        sin saber buscarte.<br>
+        Llegaste como llega la luz que no se anuncia,<br>
+        justo cuando el frío empezaba a ganarme,<br>
+        justo cuando ya no esperaba amanecer.<br>
+        Te convertiste en mi rayito de luz.<br>
+        Aprendi a amarte despacio,<br>
+        tropezando en tus silencios,<br>
+        tratando de entender tus miedos<br>
+        admirando tus anhelos.<br>
+        Déjame amarte tal como eres,<br>
+        tal como somos, dejame amarte.<br>
+        No eres el deseo que se apaga con el día,<br>
+        eres la luz que quiero ver repetirse<br>
+        en cada amanecer que me quede por vivir.<br>
+        Permítete quedarte. Permiteme quedarme,<br>
+        en la calma y en la tormenta,<br>
+        en cada uno de los dias en <br>
+        los que nos amemos.<br>
+      </p>
+      <div class="continue-wrap">
+        <button class="pill-btn primary" onclick="showScreen('screen4')">Sigamos</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SUB-PANTALLA: MÚSICA ===================== -->
+<section id="sub-musica" class="screen">
+  <div class="sub-wrap" style="max-width:820px;">
+    <div class="reminds-scene">
+      <h2 class="reminds-title">Cancioncita para<br>mi lindo</h2>
+
+      <div class="vinyl"></div>
+
+      <div class="video-frame">
+        <!-- ✏️ Reemplaza VIDEO_ID por el ID del video de YouTube de tu canción -->
+        <iframe
+          src="https://www.youtube.com/embed/QJSrD0tPZh4"
+          title="Canción que me recuerda a ti"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+    <div class="continue-wrap">
+      <button class="pill-btn primary" onclick="showScreen('screen4')">Y ya, nub</button>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
